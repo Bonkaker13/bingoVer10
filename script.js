@@ -579,3 +579,4 @@ function changeButtonAttributes(clickedButton){
   });
   clickedButton.classList.add("active");
 }
+
